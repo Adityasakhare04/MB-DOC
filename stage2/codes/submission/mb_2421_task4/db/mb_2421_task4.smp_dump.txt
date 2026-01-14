@@ -1,0 +1,23 @@
+
+State Machine - |mb_2421_task4|t2c_maze_explorer:inst3|state
+Name state.WAIT 
+state.SENSE 0 
+state.WAIT 1 
+
+State Machine - |mb_2421_task4|ultrasonic_main:inst4|ultrasonic_RIGHT:u_right|state
+Name state.ST_IDLE state.ST_ECHO state.ST_TRIG 
+state.ST_IDLE 0 0 0 
+state.ST_TRIG 1 0 1 
+state.ST_ECHO 1 1 0 
+
+State Machine - |mb_2421_task4|ultrasonic_main:inst4|ultrasonic_MID:u_mid|state
+Name state.ST_IDLE state.ST_ECHO state.ST_TRIG 
+state.ST_IDLE 0 0 0 
+state.ST_TRIG 1 0 1 
+state.ST_ECHO 1 1 0 
+
+State Machine - |mb_2421_task4|ultrasonic_main:inst4|ultrasonic_LEFT:u_left|state
+Name state.ST_IDLE state.ST_ECHO state.ST_TRIG 
+state.ST_IDLE 0 0 0 
+state.ST_TRIG 1 0 1 
+state.ST_ECHO 1 1 0 

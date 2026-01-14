@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Sat Jan  3 22:27:58 2026
+Quartus Prime Version : 20.1.0 Build 711 06/05/2020 SJ Lite Edition
+Revision Name : test
+Top-level Entity Name : quadrature_decoder
+Family : Cyclone IV E
+Total logic elements : 1,463
+    Total combinational functions : 676
+    Dedicated logic registers : 1,202
+Total registers : 1202
+Total pins : 36
+Total virtual pins : 0
+Total memory bits : 8,576
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

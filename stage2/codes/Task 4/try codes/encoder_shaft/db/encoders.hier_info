@@ -1,0 +1,23 @@
+|encoders
+en_a => sync_ena.DATAIN
+en_b => sync_enb.DATAIN
+clk_50MHz => previous_b.CLK
+clk_50MHz => previous_a.CLK
+clk_50MHz => pos_count[0]~reg0.CLK
+clk_50MHz => pos_count[1]~reg0.CLK
+clk_50MHz => pos_count[2]~reg0.CLK
+clk_50MHz => pos_count[3]~reg0.CLK
+clk_50MHz => pos_count[4]~reg0.CLK
+clk_50MHz => current_b.CLK
+clk_50MHz => current_a.CLK
+clk_50MHz => final_syncb.CLK
+clk_50MHz => sync_enb.CLK
+clk_50MHz => final_synca.CLK
+clk_50MHz => sync_ena.CLK
+pos_count[0] <= pos_count[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+pos_count[1] <= pos_count[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+pos_count[2] <= pos_count[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+pos_count[3] <= pos_count[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+pos_count[4] <= pos_count[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

@@ -1,0 +1,35 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Eyantra 2025-2026/Task_4/simulation/modelsim
+vir_sensor
+!s110 1765979563
+!i10b 1
+!s100 mEG;4fcGjZSzfm>doC3b^1
+!s11b Dg1SIo80bB@j0V0VzS_@n1
+IG;3<7AKTR;3^87jcAA3Zc1
+VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1765960713
+8C:/Eyantra 2025-2026/Task_4/ir_sensor.v
+FC:/Eyantra 2025-2026/Task_4/ir_sensor.v
+!i122 0
+L0 1 62
+OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1765979563.000000
+!s107 C:/Eyantra 2025-2026/Task_4/ir_sensor.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Eyantra 2025-2026/Task_4|C:/Eyantra 2025-2026/Task_4/ir_sensor.v|
+!i113 1
+o-vlog01compat -work work
+!s92 -vlog01compat -work work {+incdir+C:/Eyantra 2025-2026/Task_4}
+tCvgOpt 0

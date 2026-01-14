@@ -1,0 +1,25 @@
+|ir_sensor
+clk_50MHz => counter[0].CLK
+clk_50MHz => counter[1].CLK
+clk_50MHz => counter[2].CLK
+clk_50MHz => counter[3].CLK
+clk_50MHz => counter[4].CLK
+clk_50MHz => counter[5].CLK
+clk_50MHz => counter[6].CLK
+clk_50MHz => counter[7].CLK
+clk_50MHz => counter[8].CLK
+clk_50MHz => counter[9].CLK
+clk_50MHz => counter[10].CLK
+clk_50MHz => counter[11].CLK
+clk_50MHz => counter[12].CLK
+clk_50MHz => counter[13].CLK
+clk_50MHz => counter[14].CLK
+clk_50MHz => counter[15].CLK
+clk_50MHz => state.CLK
+clk_50MHz => s_out~reg0.CLK
+clk_50MHz => final_sync_ir.CLK
+clk_50MHz => sync_ir.CLK
+ir_reciver => sync_ir.DATAIN
+s_out << s_out~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

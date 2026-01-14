@@ -1,0 +1,59 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/adi/EYRC -2025/learn/Task 0/simulation/modelsim
+vtb_two_way_switch
+Z1 !s110 1756279656
+!i10b 1
+!s100 l=8:Z3OTJ@>f;zi:XY<SA0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+ImGjB3@NVcH0IdHlMPal3S1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1756279547
+8/home/adi/EYRC -2025/learn/Task 0/tb_two_way_switch.v
+F/home/adi/EYRC -2025/learn/Task 0/tb_two_way_switch.v
+!i122 1
+L0 1 16
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1756279656.000000
+!s107 /home/adi/EYRC -2025/learn/Task 0/tb_two_way_switch.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/adi/EYRC -2025/learn/Task 0|/home/adi/EYRC -2025/learn/Task 0/tb_two_way_switch.v|
+!i113 1
+Z6 o-vlog01compat -work work
+Z7 !s92 -vlog01compat -work work {+incdir+/home/adi/EYRC -2025/learn/Task 0}
+Z8 tCvgOpt 0
+vtwo_way_switch
+R1
+!i10b 1
+!s100 jIHJ?Mk19LkTgVCNlo:jZ0
+R2
+IBLmMbh1RhhhYFZ_FO7mdK2
+R3
+R0
+w1756279474
+8/home/adi/EYRC -2025/learn/Task 0/two_way_switch.v
+F/home/adi/EYRC -2025/learn/Task 0/two_way_switch.v
+!i122 0
+L0 1 8
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/adi/EYRC -2025/learn/Task 0/two_way_switch.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/adi/EYRC -2025/learn/Task 0|/home/adi/EYRC -2025/learn/Task 0/two_way_switch.v|
+!i113 1
+R6
+R7
+R8

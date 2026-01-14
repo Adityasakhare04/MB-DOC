@@ -1,0 +1,2305 @@
+# do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying /home/adi/intelFPGA_lite/20.1/modelsim_ase/linuxaloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:30:24 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 22:30:24 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:30:24 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:30:24 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 22:30:24 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+# 
+# stdin: <EOF>
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:41:19 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 22:41:19 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:41:19 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:41:19 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 22:41:20 on Sep 22,2025, Elapsed time: 0:10:56
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 22:41:20 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:43:43 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 22:43:43 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:43:43 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:43:43 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 22:43:43 on Sep 22,2025, Elapsed time: 0:02:23
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 22:43:43 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:49:11 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 22:49:11 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:49:11 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:49:11 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 22:49:12 on Sep 22,2025, Elapsed time: 0:05:29
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 22:49:12 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:50:24 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 22:50:24 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:50:24 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:50:24 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 22:50:25 on Sep 22,2025, Elapsed time: 0:01:13
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 22:50:25 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:18:12 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:18:12 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:18:12 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:18:12 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:18:13 on Sep 22,2025, Elapsed time: 0:27:48
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:18:13 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:21:34 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:21:34 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:21:34 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:21:34 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:21:35 on Sep 22,2025, Elapsed time: 0:03:22
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:21:35 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:23:17 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:23:17 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:23:17 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:23:17 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:23:18 on Sep 22,2025, Elapsed time: 0:01:43
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:23:18 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:35:37 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:35:37 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:35:37 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:35:37 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:35:38 on Sep 22,2025, Elapsed time: 0:12:20
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:35:38 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:37:38 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:37:38 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:37:38 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:37:38 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:37:39 on Sep 22,2025, Elapsed time: 0:02:01
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:37:39 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:38:00 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:38:00 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:38:00 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:38:00 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:38:01 on Sep 22,2025, Elapsed time: 0:00:22
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:38:01 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:39:53 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:39:53 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:39:53 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:39:53 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:39:54 on Sep 22,2025, Elapsed time: 0:01:53
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:39:54 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:41:28 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:41:28 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:41:28 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:41:28 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:41:29 on Sep 22,2025, Elapsed time: 0:01:35
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:41:29 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:46:43 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:46:43 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:46:44 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:46:44 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:46:44 on Sep 22,2025, Elapsed time: 0:05:15
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:46:44 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:47:53 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:47:53 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:47:53 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:47:53 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:47:54 on Sep 22,2025, Elapsed time: 0:01:10
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:47:54 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:49:33 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:49:33 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:49:33 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:49:33 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:49:34 on Sep 22,2025, Elapsed time: 0:01:40
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:49:34 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:53:29 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:53:29 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:53:29 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:53:29 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:53:30 on Sep 22,2025, Elapsed time: 0:03:56
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:53:30 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:54:21 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:54:21 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:54:21 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:54:21 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:54:22 on Sep 22,2025, Elapsed time: 0:00:52
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:54:22 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:56:24 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:56:25 on Sep 22,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:56:25 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:56:25 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:56:26 on Sep 22,2025, Elapsed time: 0:02:04
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:56:26 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:57:39 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:57:39 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:57:39 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:57:39 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:57:40 on Sep 22,2025, Elapsed time: 0:01:14
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:57:40 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:58:57 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:58:57 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:58:57 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:58:57 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:58:58 on Sep 22,2025, Elapsed time: 0:01:18
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:58:58 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:59:55 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 23:59:55 on Sep 22,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:59:55 on Sep 22,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 23:59:56 on Sep 22,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 23:59:56 on Sep 22,2025, Elapsed time: 0:00:58
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 23:59:56 on Sep 22,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:00:51 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:00:51 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:00:51 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:00:51 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:00:52 on Sep 23,2025, Elapsed time: 0:00:56
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:00:52 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:01:35 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:01:35 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:01:35 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:01:35 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:01:36 on Sep 23,2025, Elapsed time: 0:00:44
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:01:36 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:02:19 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:02:20 on Sep 23,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:02:20 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:02:20 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:02:20 on Sep 23,2025, Elapsed time: 0:00:44
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:02:20 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:03:30 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:03:30 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:03:30 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:03:30 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:03:31 on Sep 23,2025, Elapsed time: 0:01:11
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:03:31 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:06:30 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:06:30 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:06:30 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:06:30 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:06:31 on Sep 23,2025, Elapsed time: 0:03:00
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:06:31 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:10:44 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:10:44 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:10:44 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:10:44 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:10:45 on Sep 23,2025, Elapsed time: 0:04:14
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:10:45 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:13:02 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:13:02 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:13:02 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:13:02 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:13:03 on Sep 23,2025, Elapsed time: 0:02:18
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:13:03 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:14:01 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:14:01 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:14:02 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:14:02 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:14:02 on Sep 23,2025, Elapsed time: 0:00:59
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:14:02 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:19:52 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:19:52 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:19:52 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:19:53 on Sep 23,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:19:53 on Sep 23,2025, Elapsed time: 0:05:51
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:19:53 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:21:47 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:21:47 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:21:47 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:21:47 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:21:48 on Sep 23,2025, Elapsed time: 0:01:55
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:21:48 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:23:14 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:23:15 on Sep 23,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:23:15 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:23:15 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:23:15 on Sep 23,2025, Elapsed time: 0:01:27
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:23:15 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:29:58 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:29:58 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:29:58 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:29:58 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:29:59 on Sep 23,2025, Elapsed time: 0:06:44
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:29:59 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:32:38 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:32:38 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:32:38 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:32:38 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:32:39 on Sep 23,2025, Elapsed time: 0:02:40
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:32:39 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:33:36 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:33:36 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:33:36 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:33:36 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:33:36 on Sep 23,2025, Elapsed time: 0:00:57
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:33:36 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:34:25 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:34:25 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:34:25 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:34:25 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:34:26 on Sep 23,2025, Elapsed time: 0:00:50
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:34:26 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:38:29 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:38:29 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:38:29 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:38:29 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:38:30 on Sep 23,2025, Elapsed time: 0:04:04
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:38:30 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:47:48 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:47:48 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:47:48 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:47:48 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:47:49 on Sep 23,2025, Elapsed time: 0:09:19
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:47:49 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# Error(s) encountered, please check your design!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:52:54 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:52:54 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:52:54 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:52:54 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:52:55 on Sep 23,2025, Elapsed time: 0:05:06
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:52:55 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:57:45 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 00:57:45 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:57:45 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:57:45 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 00:57:46 on Sep 23,2025, Elapsed time: 0:04:51
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:57:46 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:07:33 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 01:07:34 on Sep 23,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:07:34 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 01:07:34 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 01:07:34 on Sep 23,2025, Elapsed time: 0:09:48
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 01:07:34 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:08:45 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 01:08:45 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:08:45 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 01:08:45 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 01:08:46 on Sep 23,2025, Elapsed time: 0:01:12
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 01:08:46 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:10:36 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 01:10:36 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:10:36 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 01:10:36 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 01:10:37 on Sep 23,2025, Elapsed time: 0:01:51
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 01:10:37 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:11:37 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 01:11:37 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:11:37 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 01:11:37 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 01:11:37 on Sep 23,2025, Elapsed time: 0:01:00
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 01:11:37 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:13:34 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 01:13:34 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:13:34 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 01:13:34 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 01:13:35 on Sep 23,2025, Elapsed time: 0:01:58
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 01:13:35 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:18:13 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 01:18:13 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:18:13 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 01:18:13 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 01:18:14 on Sep 23,2025, Elapsed time: 0:04:39
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 01:18:14 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:23:02 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 01:23:02 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:23:02 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 01:23:02 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 01:23:03 on Sep 23,2025, Elapsed time: 0:04:49
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 01:23:03 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!
+do t1b_ultrasonic_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/code {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:30:54 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/code" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v 
+# -- Compiling module t1b_ultrasonic
+# 
+# Top level modules:
+# 	t1b_ultrasonic
+# End time: 01:30:54 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/Task1/t1b_ultrasonic/.test {/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 01:30:54 on Sep 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test" /home/adi/EYRC -2025/Task1/t1b_ultrasonic/.test/tb.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 01:30:54 on Sep 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
+# End time: 01:30:55 on Sep 23,2025, Elapsed time: 0:07:52
+# Errors: 0, Warnings: 0
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 01:30:55 on Sep 23,2025
+# Loading work.tb
+# Loading work.t1b_ultrasonic
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 48065350 ns
+# No errors encountered, congratulations!

@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Mon Jan  5 23:03:41 2026
+Quartus Prime Version : 20.1.0 Build 711 06/05/2020 SJ Lite Edition
+Revision Name : mb
+Top-level Entity Name : mb1
+Family : Cyclone IV E
+Total logic elements : 3,152
+    Total combinational functions : 2,272
+    Dedicated logic registers : 1,713
+Total registers : 1713
+Total pins : 70
+Total virtual pins : 0
+Total memory bits : 8,960
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

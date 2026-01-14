@@ -1,0 +1,6 @@
+
+State Machine - |t1b_ultrasonic|state
+Name state.ST_IDLE state.ST_ECHO state.ST_TRIG 
+state.ST_IDLE 0 0 0 
+state.ST_TRIG 1 0 1 
+state.ST_ECHO 1 1 0 

@@ -1,0 +1,59 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/adi/EYRC -2025/Task 0/sequence_detector/simulation/modelsim
+vsequence_detector
+Z1 !s110 1756292505
+!i10b 1
+!s100 dC4R9oClnzA_[MR?`iSz]3
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IbD0O3J6l>67S6M:L>KfMM1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1756292436
+8/home/adi/EYRC -2025/Task 0/sequence_detector/sequence_detector.v
+F/home/adi/EYRC -2025/Task 0/sequence_detector/sequence_detector.v
+!i122 0
+L0 3 64
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1756292505.000000
+!s107 /home/adi/EYRC -2025/Task 0/sequence_detector/sequence_detector.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/adi/EYRC -2025/Task 0/sequence_detector|/home/adi/EYRC -2025/Task 0/sequence_detector/sequence_detector.v|
+!i113 1
+Z6 o-vlog01compat -work work
+!s92 -vlog01compat -work work {+incdir+/home/adi/EYRC -2025/Task 0/sequence_detector}
+Z7 tCvgOpt 0
+vtb
+R1
+!i10b 1
+!s100 JkcG2O^bAn>NKCHHi03zX1
+R2
+INP5F1c3l8BWDS2`SWU_?Z3
+R3
+R0
+w1693244360
+8/home/adi/EYRC -2025/Task 0/sequence_detector/simulation/modelsim/tb.v
+F/home/adi/EYRC -2025/Task 0/sequence_detector/simulation/modelsim/tb.v
+!i122 1
+L0 3 94
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/adi/EYRC -2025/Task 0/sequence_detector/simulation/modelsim/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/adi/EYRC -2025/Task 0/sequence_detector/simulation/modelsim|/home/adi/EYRC -2025/Task 0/sequence_detector/simulation/modelsim/tb.v|
+!i113 1
+R6
+!s92 -vlog01compat -work work {+incdir+/home/adi/EYRC -2025/Task 0/sequence_detector/simulation/modelsim}
+R7

@@ -1,0 +1,49 @@
+# do two_way_switch_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying /home/adi/intelFPGA_lite/20.1/modelsim_ase/linuxaloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/learn/Task\ 0 {/home/adi/EYRC -2025/learn/Task 0/two_way_switch.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:57:36 on Aug 27,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/learn/Task 0" /home/adi/EYRC -2025/learn/Task 0/two_way_switch.v 
+# -- Compiling module two_way_switch
+# 
+# Top level modules:
+# 	two_way_switch
+# End time: 12:57:36 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/adi/EYRC\ -2025/learn/Task\ 0 {/home/adi/EYRC -2025/learn/Task 0/tb_two_way_switch.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:57:36 on Aug 27,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/adi/EYRC -2025/learn/Task 0" /home/adi/EYRC -2025/learn/Task 0/tb_two_way_switch.v 
+# -- Compiling module tb_two_way_switch
+# 
+# Top level modules:
+# 	tb_two_way_switch
+# End time: 12:57:36 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb_two_way_switch
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb_two_way_switch 
+# Start time: 12:57:36 on Aug 27,2025
+# Loading work.tb_two_way_switch
+# Loading work.two_way_switch
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# 
+# stdin: <EOF>
+# End time: 12:58:03 on Aug 27,2025, Elapsed time: 0:00:27
+# Errors: 0, Warnings: 0

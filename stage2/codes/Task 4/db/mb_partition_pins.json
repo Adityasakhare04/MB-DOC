@@ -1,0 +1,229 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "in1",
+					"strict" : false
+				},
+				{
+					"name" : "in2",
+					"strict" : false
+				},
+				{
+					"name" : "in3",
+					"strict" : false
+				},
+				{
+					"name" : "ena",
+					"strict" : false
+				},
+				{
+					"name" : "enb",
+					"strict" : false
+				},
+				{
+					"name" : "trigL",
+					"strict" : false
+				},
+				{
+					"name" : "trigM",
+					"strict" : false
+				},
+				{
+					"name" : "trigR",
+					"strict" : false
+				},
+				{
+					"name" : "DistL[9]",
+					"strict" : false
+				},
+				{
+					"name" : "DistL[8]",
+					"strict" : false
+				},
+				{
+					"name" : "DistL[7]",
+					"strict" : false
+				},
+				{
+					"name" : "DistL[6]",
+					"strict" : false
+				},
+				{
+					"name" : "DistL[5]",
+					"strict" : false
+				},
+				{
+					"name" : "DistL[4]",
+					"strict" : false
+				},
+				{
+					"name" : "DistL[3]",
+					"strict" : false
+				},
+				{
+					"name" : "DistL[2]",
+					"strict" : false
+				},
+				{
+					"name" : "DistL[1]",
+					"strict" : false
+				},
+				{
+					"name" : "DistL[0]",
+					"strict" : false
+				},
+				{
+					"name" : "DistM[9]",
+					"strict" : false
+				},
+				{
+					"name" : "DistM[8]",
+					"strict" : false
+				},
+				{
+					"name" : "DistM[7]",
+					"strict" : false
+				},
+				{
+					"name" : "DistM[6]",
+					"strict" : false
+				},
+				{
+					"name" : "DistM[5]",
+					"strict" : false
+				},
+				{
+					"name" : "DistM[4]",
+					"strict" : false
+				},
+				{
+					"name" : "DistM[3]",
+					"strict" : false
+				},
+				{
+					"name" : "DistM[2]",
+					"strict" : false
+				},
+				{
+					"name" : "DistM[1]",
+					"strict" : false
+				},
+				{
+					"name" : "DistM[0]",
+					"strict" : false
+				},
+				{
+					"name" : "DistR[9]",
+					"strict" : false
+				},
+				{
+					"name" : "DistR[8]",
+					"strict" : false
+				},
+				{
+					"name" : "DistR[7]",
+					"strict" : false
+				},
+				{
+					"name" : "DistR[6]",
+					"strict" : false
+				},
+				{
+					"name" : "DistR[5]",
+					"strict" : false
+				},
+				{
+					"name" : "DistR[4]",
+					"strict" : false
+				},
+				{
+					"name" : "DistR[3]",
+					"strict" : false
+				},
+				{
+					"name" : "DistR[2]",
+					"strict" : false
+				},
+				{
+					"name" : "DistR[1]",
+					"strict" : false
+				},
+				{
+					"name" : "DistR[0]",
+					"strict" : false
+				},
+				{
+					"name" : "move[2]",
+					"strict" : false
+				},
+				{
+					"name" : "move[1]",
+					"strict" : false
+				},
+				{
+					"name" : "move[0]",
+					"strict" : false
+				},
+				{
+					"name" : "move_op[2]",
+					"strict" : false
+				},
+				{
+					"name" : "move_op[1]",
+					"strict" : false
+				},
+				{
+					"name" : "move_op[0]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "rst",
+					"strict" : false
+				},
+				{
+					"name" : "left",
+					"strict" : false
+				},
+				{
+					"name" : "right",
+					"strict" : false
+				},
+				{
+					"name" : "mid",
+					"strict" : false
+				},
+				{
+					"name" : "enc_a",
+					"strict" : false
+				},
+				{
+					"name" : "enc_b",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tms",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tck",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tdi",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tdo",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

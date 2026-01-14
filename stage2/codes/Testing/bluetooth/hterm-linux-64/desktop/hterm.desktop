@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=HTerm
+Comment=Terminal program for serial communication
+Exec=hterm %f
+Icon=hterm
+Terminal=false
+Categories=Development

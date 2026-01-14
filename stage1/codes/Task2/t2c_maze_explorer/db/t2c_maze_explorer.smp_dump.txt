@@ -1,0 +1,6 @@
+
+State Machine - |t2c_maze_explorer|state
+Name state.IDLE state.UPDATE_COORDINATES state.SENSE 
+state.IDLE 0 0 0 
+state.SENSE 1 0 1 
+state.UPDATE_COORDINATES 1 1 0 

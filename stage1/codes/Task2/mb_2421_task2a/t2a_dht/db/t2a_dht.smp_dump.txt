@@ -1,0 +1,9 @@
+
+State Machine - |t2a_dht|state
+Name state.DONE state.DELAY state.REC state.WAIT_HIGH state.WAIT_LOW state.START 
+state.START 0 0 0 0 0 0 
+state.WAIT_LOW 0 0 0 0 1 1 
+state.WAIT_HIGH 0 0 0 1 0 1 
+state.REC 0 0 1 0 0 1 
+state.DELAY 0 1 0 0 0 1 
+state.DONE 1 0 0 0 0 1 

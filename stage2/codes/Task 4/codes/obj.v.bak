@@ -1,0 +1,11 @@
+module obj_(
+	input ir
+	output [2:0] move
+);
+wire ir_1;
+assign ir_1 = ir;
+always@(*)begin
+	if (!(ir_1))
+		move = 3'b000;
+end
+endmodule

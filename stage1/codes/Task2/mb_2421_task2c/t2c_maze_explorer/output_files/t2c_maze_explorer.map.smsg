@@ -1,0 +1,3 @@
+Warning (10268): Verilog HDL information at t2c_maze_explorer.v(191): always construct contains both blocking and non-blocking assignments File: /home/adi/EYRC -2025/Task2/t2c_maze_explorer/code/t2c_maze_explorer.v Line: 191
+Info (10281): Verilog HDL Declaration information at t2c_maze_explorer.v(6): object "left" differs only in case from object "LEFT" in the same scope File: /home/adi/EYRC -2025/Task2/t2c_maze_explorer/code/t2c_maze_explorer.v Line: 6
+Info (10281): Verilog HDL Declaration information at t2c_maze_explorer.v(6): object "right" differs only in case from object "RIGHT" in the same scope File: /home/adi/EYRC -2025/Task2/t2c_maze_explorer/code/t2c_maze_explorer.v Line: 6

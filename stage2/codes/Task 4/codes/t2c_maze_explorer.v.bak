@@ -1,0 +1,47 @@
+// Task 2C - MazeSolver Bot
+
+module t2c_maze_explorer (
+    input clk,
+    input rst_n,
+    input left, mid, right, // 0 - no wall, 1 - wall
+    output reg [2:0] move
+);
+
+/*
+
+| cmd | move  | meaning   |
+|-----|-------|-----------|
+| 000 | 0     | STOP      |
+| 001 | 1     | FORWARD   |
+| 010 | 2     | LEFT      |
+| 011 | 3     | RIGHT     | 
+| 100 | 4     | U_TURN    |
+
+START POS   : 4,0
+EXIT POS    : 4,8
+DEADENDS    : 9
+
+*/
+//////////////////DO NOT MAKE ANY CHANGES ABOVE THIS LINE //////////////////
+
+always @(posedge clk or negedge rst_n) begin
+    if (!rst_n)
+        move <= 3'b000;  // STOP on reset
+    else begin
+        case ({left, mid, right})
+            3'b000: move <= 3'b010;  // open all sides → prefer LEFT
+            3'b001: move <= 3'b010;  // right wall only → go LEFT
+            3'b010: move <= 3'b010;  // front wall only → turn LEFT
+            3'b011: move <= 3'b010;  // front+right wall → turn LEFT
+            3'b100: move <= 3'b001;  // left wall only → go FORWARD
+            3'b101: move <= 3'b001;  // left & right walls → go FORWARD
+            3'b110: move <= 3'b011;  // left+front walls → turn RIGHT
+            3'b111: move <= 3'b100;  // walls all around → U-TURN
+            default: move <= 3'b000; // safety
+        endcase
+    end
+end
+
+//////////////////DO NOT MAKE ANY CHANGES BELOW THIS LINE //////////////////
+
+endmodule

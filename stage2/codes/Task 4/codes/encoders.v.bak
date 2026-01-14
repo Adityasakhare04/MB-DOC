@@ -1,0 +1,133 @@
+module encoders (
+    input  wire clk,
+    input  wire rst_n,
+    input  wire enc_a,
+    input  wire enc_b,
+	 input [2:0] move_ip,
+    output reg  [2:0] move_op,
+    output reg  [11:0] enca_cnt,
+    output reg  [11:0] encb_cnt
+);
+
+    // =========================================
+    // Encoder Synchronization
+    // =========================================
+    reg enc_a_d, enc_a_dd;
+    reg enc_b_d, enc_b_dd;
+
+    wire enc_a_pulse = enc_a_dd & ~enc_a_d;
+    wire enc_b_pulse = enc_b_dd & ~enc_b_d;	
+	
+    always @(posedge clk) begin
+        enc_a_dd <= enc_a_d;
+        enc_a_d  <= enc_a;
+        enc_b_dd <= enc_b_d;
+        enc_b_d  <= enc_b;
+    end
+
+    // =========================================
+    // Parameters
+    // =========================================
+    parameter FORWARD_CNT = 11'd1220;
+    parameter LEFT_CNT    = 11'd725;
+	 parameter RIGHT_CNT   = 11'd715;
+	 parameter U_CNT       = 11'd676;
+	 parameter FWD_T_CNT   = 11'd800;
+    // =========================================
+    // Main Control Logic
+    // =========================================
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            enca_cnt <= 0;
+            encb_cnt <= 0;
+            move_op     <= 3'b000;   // FORWARD
+        end
+        else begin
+		  move_op <= move_ip;
+            case (move_op)
+
+                // -------- FORWARD STATE --------
+                3'b001: begin
+
+                    if (enc_a_pulse)							
+                        enca_cnt <= enca_cnt + 1'b1;
+
+                    if (enc_b_pulse)
+                        encb_cnt <= encb_cnt + 1'b1;
+                        
+                    // STOP condition
+                    if ((enca_cnt >= FORWARD_CNT) && (encb_cnt >= FORWARD_CNT)) begin
+                        move_op <= 3'b000;   // STOP
+                    end
+                end
+					 
+					 
+					 //-------LEFT-------
+					 3'b010: begin
+
+                    if (enc_a_pulse)                    
+                        enca_cnt <= enca_cnt + 1'b1;
+
+                    if (enc_b_pulse)
+                        encb_cnt <= encb_cnt + 1'b1;
+								
+						if ((enca_cnt >= LEFT_CNT) || (encb_cnt >= LEFT_CNT)) begin
+                        move_op <= 3'b101;   // STOP
+                    end
+                end	
+					 
+					 
+//					 //------RIGHT------
+					 3'b011: begin
+
+                    if (enc_a_pulse)                    
+                        enca_cnt <= enca_cnt + 1'b1;
+
+                    if (enc_b_pulse)
+                        encb_cnt <= encb_cnt + 1'b1;
+								
+						if ((enca_cnt >= RIGHT_CNT) || (encb_cnt >= RIGHT_CNT)) begin
+                        move_op <= 3'b101;   // STOP
+                    end
+                end	
+					 
+					//-------180------- 
+					3'b100: begin
+
+                    if (enc_a_pulse)                    
+                        enca_cnt <= enca_cnt + 1'b1;
+
+                    if (enc_b_pulse)
+                        encb_cnt <= encb_cnt + 1'b1;
+								
+						if ((enca_cnt >= U_CNT) && (encb_cnt >= U_CNT)) begin
+                        move_op <= 3'b000;   // STOP
+                    end
+                end	
+					 
+					//------TURN-FORWARD------ 
+					 3'b101:begin
+				
+					    if (enc_a_pulse)                    
+                        enca_cnt <= enca_cnt + 1'b1;
+
+                    if (enc_b_pulse)
+                        encb_cnt <= encb_cnt + 1'b1;
+								
+						if ((enca_cnt >= FWD_T_CNT) && (encb_cnt >= FWD_T_CNT)) begin
+                        move_op <= 3'b000;   // STOP
+                    end
+						  end
+                // -------- STOP STATE --------
+//                3'b000: begin
+//                    // Freeze counters
+//                    enca_cnt <= enca_cnt;
+//                    encb_cnt <= encb_cnt;
+//                end
+
+                default: move_op <= 3'b000;
+            endcase
+        end
+    end
+
+endmodule

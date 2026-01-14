@@ -1,0 +1,1 @@
+Warning (10268): Verilog HDL information at t1b_ultrasonic.v(52): always construct contains both blocking and non-blocking assignments File: /home/adi/EYRC -2025/Task1/t1b_ultrasonic/code/t1b_ultrasonic.v Line: 52

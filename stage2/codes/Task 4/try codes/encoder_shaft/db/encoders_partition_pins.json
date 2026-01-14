@@ -1,0 +1,41 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "pos_count[0]",
+					"strict" : false
+				},
+				{
+					"name" : "pos_count[1]",
+					"strict" : false
+				},
+				{
+					"name" : "pos_count[2]",
+					"strict" : false
+				},
+				{
+					"name" : "pos_count[3]",
+					"strict" : false
+				},
+				{
+					"name" : "pos_count[4]",
+					"strict" : false
+				},
+				{
+					"name" : "clk_50MHz",
+					"strict" : false
+				},
+				{
+					"name" : "en_a",
+					"strict" : false
+				},
+				{
+					"name" : "en_b",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

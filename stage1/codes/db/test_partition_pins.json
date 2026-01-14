@@ -1,0 +1,169 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "position[0]",
+					"strict" : false
+				},
+				{
+					"name" : "position[1]",
+					"strict" : false
+				},
+				{
+					"name" : "position[2]",
+					"strict" : false
+				},
+				{
+					"name" : "position[3]",
+					"strict" : false
+				},
+				{
+					"name" : "position[4]",
+					"strict" : false
+				},
+				{
+					"name" : "position[5]",
+					"strict" : false
+				},
+				{
+					"name" : "position[6]",
+					"strict" : false
+				},
+				{
+					"name" : "position[7]",
+					"strict" : false
+				},
+				{
+					"name" : "position[8]",
+					"strict" : false
+				},
+				{
+					"name" : "position[9]",
+					"strict" : false
+				},
+				{
+					"name" : "position[10]",
+					"strict" : false
+				},
+				{
+					"name" : "position[11]",
+					"strict" : false
+				},
+				{
+					"name" : "position[12]",
+					"strict" : false
+				},
+				{
+					"name" : "position[13]",
+					"strict" : false
+				},
+				{
+					"name" : "position[14]",
+					"strict" : false
+				},
+				{
+					"name" : "position[15]",
+					"strict" : false
+				},
+				{
+					"name" : "position[16]",
+					"strict" : false
+				},
+				{
+					"name" : "position[17]",
+					"strict" : false
+				},
+				{
+					"name" : "position[18]",
+					"strict" : false
+				},
+				{
+					"name" : "position[19]",
+					"strict" : false
+				},
+				{
+					"name" : "position[20]",
+					"strict" : false
+				},
+				{
+					"name" : "position[21]",
+					"strict" : false
+				},
+				{
+					"name" : "position[22]",
+					"strict" : false
+				},
+				{
+					"name" : "position[23]",
+					"strict" : false
+				},
+				{
+					"name" : "position[24]",
+					"strict" : false
+				},
+				{
+					"name" : "position[25]",
+					"strict" : false
+				},
+				{
+					"name" : "position[26]",
+					"strict" : false
+				},
+				{
+					"name" : "position[27]",
+					"strict" : false
+				},
+				{
+					"name" : "position[28]",
+					"strict" : false
+				},
+				{
+					"name" : "position[29]",
+					"strict" : false
+				},
+				{
+					"name" : "position[30]",
+					"strict" : false
+				},
+				{
+					"name" : "position[31]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "rst_n",
+					"strict" : false
+				},
+				{
+					"name" : "enc_b",
+					"strict" : false
+				},
+				{
+					"name" : "enc_a",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tms",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tck",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tdi",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tdo",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
